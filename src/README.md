@@ -12,21 +12,22 @@ This project converts each 3-layer CNN (4,970 parameters) from the **Google Rese
 
 ## Project Structure
 
+```text
 gnnaplied/
+├── checkpoints/
+│   └── best_gnn.pt          # Saved weights of thebest-performing GNN model  
 ├── data/
 │   └── mnist/
-│       ├── weights.npy          # ~5.3 GB flattened CNN checkpoints (loaded via mmap)
-│       ├── metrics.csv          # Ground-truth test accuracy & training step metadata
-│       └── layout.csv           # Exact parameter slice indices and tensor shapes
+│       ├── layout.csv       # Exact parameter slice indices and tensor shapes
+│       ├── metrics.csv      # Ground-truth test accuracy & training step metadata
+│       └── weights.npy      # ~5.3 GB flattened CNN checkpoints (loaded via mmap)
 ├── src/
 │   ├── __init__.py
-│   ├── dataset.py               # Low-RAM mmap Dataset & Weight-to-Graph converter
-│   ├── model.py                 # Edge-Conditioned GNN (NNConv) architecture
-│   └── train.py                 # Training loop, MSE loss & Kendall's Tau evaluation
-├── checkpoints/
-│   └── best_gnn.pt              # Saved weights of the best-performing GNN model
+│   ├── dataset.py           # Low-RAM mmap Dataset & Weight-to-Graph converter
+│   ├── model.py             # Edge-Conditioned GNN (NNConv) architecture
+│   └── train.py             # Training loop, MSE loss & Kendall's Tau evaluation
 └── README.md
-
+```
 ---
 
 ## Graph Representation & Architecture
