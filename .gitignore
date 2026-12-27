@@ -1,0 +1,7 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Datasets and large model weights
+data/
+checkpoints/*.pt
