@@ -68,7 +68,7 @@ Designed to run smoothly on consumer hardware (**6GB VRAM / 6GB free system RAM*
 
 ### 2. Dataset Preparation
 1. Obtain the MNIST subset (`weights.npy`, `metrics.csv`, and `layout.csv`) from the Google Research `dnn_predict_accuracy` repository:
-   https://github.com
+   
 2. Place all three files directly inside `data/mnist/`.
 
 ### 3. Training & Evaluation
